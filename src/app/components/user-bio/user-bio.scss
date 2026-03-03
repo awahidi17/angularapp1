@@ -1,0 +1,50 @@
+.panel{
+  border-radius: 18px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 14px 40px rgba(0,0,0,.35);
+}
+
+h3{ margin: 0 0 10px; }
+
+p{
+  margin: 0 0 12px;
+  color: rgba(226,232,240,.92);
+  line-height: 1.6;
+}
+
+textarea{
+  width: 100%;
+  resize: vertical;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: rgba(15,23,42,.45);
+  color: var(--text);
+  outline: none;
+}
+textarea:focus{
+  border-color: rgba(147,197,253,.55);
+  box-shadow: 0 0 0 4px rgba(43,108,176,.18);
+}
+
+.row{
+  margin-top: 10px;
+  display:flex;
+  gap: 10px;
+}
+
+button{
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(15,23,42,.55);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor:pointer;
+}
+button.primary{
+  background: linear-gradient(135deg, var(--brand), rgba(99,102,241,.85));
+  border: none;
+}
+button:hover{ filter: brightness(1.05); }

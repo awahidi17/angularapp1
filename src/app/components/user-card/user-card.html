@@ -1,0 +1,25 @@
+<div class="card" *ngIf="user$ | async as user">
+  <div class="head">
+    <img class="photo" [src]="user.profilePicture" alt="Profile picture" />
+    <div class="meta">
+      <h2>{{ user.name }}</h2>
+      <p class="small">Age: {{ user.age }}</p>
+    </div>
+
+    <span class="status" [class.on]="user.isOnline" [class.off]="!user.isOnline">
+      <span class="pulse" aria-hidden="true"></span>
+      {{ user.isOnline ? 'Online' : 'Offline' }}
+    </span>
+  </div>
+
+  <div class="rows">
+    <div class="row">
+      <span class="label">Focus</span>
+      <span class="value">Web apps • Clean UI</span>
+    </div>
+    <div class="row">
+      <span class="label">Tools</span>
+      <span class="value">Angular • TypeScript • Git</span>
+    </div>
+  </div>
+</div>

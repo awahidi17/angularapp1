@@ -1,0 +1,7 @@
+<div class="panel" *ngIf="user$ | async as user">
+  <div class="line">
+    <p>Status: <strong>{{ user.isOnline ? 'Online' : 'Offline' }}</strong></p>
+    <button (click)="toggle()">Toggle Status</button>
+  </div>
+  <p class="note">This button updates the shared user state through the service.</p>
+</div>
